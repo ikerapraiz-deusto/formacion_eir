@@ -1,0 +1,198 @@
+[
+  {
+    "objectID": "posts/ejemplo_1.html",
+    "href": "posts/ejemplo_1.html",
+    "title": "Nueva intervención sanitaria",
+    "section": "",
+    "text": "Objetivo: Determinar la eficacia de una intervención de educación para la salud (EpS) que integra activos comunitarios del barrio de Deusto (Bilbao) frente a la atención clínica habitual en el control de la Diabetes Mellitus Tipo 2 (DM2).\nDiseño: Ensayo clínico aleatorizado (ECA) de grupos paralelos, controlado y abierto, con 12 meses de seguimiento.\nResultados: Se reclutaron 120 pacientes. A los 12 meses, el Grupo de Intervención (GI) mostró una reducción media de \\(HbA_{1c}\\) de \\(0.7\\%\\) (IC 95%: 0.5-0.9; \\(p &lt; 0.001\\)), mientras que el Grupo Control (GC) no mostró cambios significativos (\\(0.1\\%\\)). Las variables secundarias (peso, actividad física y calidad de vida) mostraron mejoras clínicas sustanciales en el GI.\nConclusiones: La utilización de recursos del entorno urbano y social del paciente (prescripción social) mejora la adherencia y los resultados metabólicos de forma superior a la educación convencional en consulta."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#diseño-del-estudio",
+    "href": "posts/ejemplo_1.html#diseño-del-estudio",
+    "title": "Nueva intervención sanitaria",
+    "section": "Diseño del Estudio",
+    "text": "Diseño del Estudio\nSe realizó un ensayo clínico controlado y aleatorizado en el Centro de Salud de Deusto (OSI Bilbao-Basurto). El estudio se diseñó siguiendo las directrices CONSORT."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#participantes-y-criterios-de-selección",
+    "href": "posts/ejemplo_1.html#participantes-y-criterios-de-selección",
+    "title": "Nueva intervención sanitaria",
+    "section": "Participantes y Criterios de Selección",
+    "text": "Participantes y Criterios de Selección\nSe incluyeron pacientes de ambos sexos, residentes en Deusto, de entre 45 y 75 años, diagnosticados de DM2 con al menos un año de evolución y un control metabólico deficiente (\\(HbA_{1c}\\) entre \\(7.0\\%\\) y \\(9.5\\%\\)).\n\nExclusiones: Enfermedad psiquiátrica grave, dependencia física que impidiera caminar 30 minutos, o participación en otros programas de EpS en los últimos 6 meses.\nMuestra: 120 sujetos (60 por brazo), calculada para detectar una diferencia de \\(0.5\\%\\) en \\(HbA_{1c}\\) con un poder del \\(80\\%\\)."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#intervenciones",
+    "href": "posts/ejemplo_1.html#intervenciones",
+    "title": "Nueva intervención sanitaria",
+    "section": "Intervenciones",
+    "text": "Intervenciones\n\nGrupo Control (GC)\nRecibieron la “Atención Habitual”: revisiones trimestrales con enfermería de familia, entrega de folletos dietéticos estándar y ajustes farmacológicos según criterio médico.\n\n\nGrupo de Intervención (GI): Programa “Deusto-Osasun”\nLa intervención consistió en 8 sesiones intensivas (semanales) y 4 sesiones de refuerzo (mensuales). Los componentes clave fueron: 1. Talleres de Compra Saludable: Realizados en el Mercado de Deusto, donde una nutricionista enseñaba a leer etiquetas y seleccionar productos frescos de temporada. 2. Rutas de Actividad Física: Caminatas grupales por la ribera de la ría (Botica Vieja) integrando ejercicios de fuerza funcional con mobiliario urbano. 3. Culinaria Adaptada: Talleres en centros de distrito sobre cocina vasca cardiosaludable. 4. Prescripción Social: Vinculación con grupos de tiempo libre y asociaciones del barrio para combatir la soledad."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#variables-y-mediciones",
+    "href": "posts/ejemplo_1.html#variables-y-mediciones",
+    "title": "Nueva intervención sanitaria",
+    "section": "Variables y Mediciones",
+    "text": "Variables y Mediciones\nLas mediciones se realizaron en el momento basal (\\(T_0\\)), a los 6 meses (\\(T_1\\)) y a los 12 meses (\\(T_2\\)).\n\nVariable Principal: Niveles de Hemoglobina Glicosilada (\\(HbA_{1c}\\)).\nVariables Secundarias: IMC, perímetro abdominal, test de adherencia a dieta mediterránea (PREDIMED), y calidad de vida mediante el cuestionario SF-12."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#financiación",
+    "href": "posts/ejemplo_1.html#financiación",
+    "title": "Nueva intervención sanitaria",
+    "section": "Financiación",
+    "text": "Financiación\nEste estudio ha sido financiado por la convocatoria de Ayudas a la Investigación en Atención Primaria del Gobierno Vasco (2024-2026)."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#características-de-la-muestra",
+    "href": "posts/ejemplo_1.html#características-de-la-muestra",
+    "title": "Nueva intervención sanitaria",
+    "section": "Características de la Muestra",
+    "text": "Características de la Muestra\nDe los 120 participantes iniciales, 108 completaron el seguimiento a los 12 meses (90% de retención). No hubo diferencias basales significativas en edad (media 66.8 años), sexo ni niveles de \\(HbA_{1c}\\)."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#control-metabólico-hba_1c",
+    "href": "posts/ejemplo_1.html#control-metabólico-hba_1c",
+    "title": "Nueva intervención sanitaria",
+    "section": "Control Metabólico (\\(HbA_{1c}\\))",
+    "text": "Control Metabólico (\\(HbA_{1c}\\))\nA los 6 meses, el GI redujo su \\(HbA_{1c}\\) media de \\(8.1\\%\\) a \\(7.2\\%\\). A los 12 meses, esta cifra se estabilizó en \\(7.4\\%\\). En contraste, el GC inició en \\(8.2\\%\\) y finalizó en \\(8.1\\%\\). La diferencia neta entre grupos fue de \\(0.7\\) puntos porcentuales (\\(p &lt; 0.001\\))."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#cambios-en-el-estilo-de-vida",
+    "href": "posts/ejemplo_1.html#cambios-en-el-estilo-de-vida",
+    "title": "Nueva intervención sanitaria",
+    "section": "Cambios en el Estilo de Vida",
+    "text": "Cambios en el Estilo de Vida\nEl GI mostró un cambio de comportamiento robusto: * Actividad Física: Incremento medio de 3,800 pasos diarios (medidos con podómetro). * Alimentación: La puntuación en el test PREDIMED aumentó de una media de 6 a 11 puntos (\\(p &lt; 0.01\\)). * Peso: Reducción media de \\(3.4\\) kg en el GI frente a \\(0.3\\) kg en el GC."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#calidad-de-vida-sf-12",
+    "href": "posts/ejemplo_1.html#calidad-de-vida-sf-12",
+    "title": "Nueva intervención sanitaria",
+    "section": "Calidad de Vida (SF-12)",
+    "text": "Calidad de Vida (SF-12)\nEl componente de salud mental del SF-12 mejoró significativamente en el GI (\\(+12\\) puntos), correlacionándose positivamente con la participación en las caminatas grupales por el barrio."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#el-factor-deusto-identidad-y-proximidad",
+    "href": "posts/ejemplo_1.html#el-factor-deusto-identidad-y-proximidad",
+    "title": "Nueva intervención sanitaria",
+    "section": "El factor Deusto: Identidad y Proximidad",
+    "text": "El factor Deusto: Identidad y Proximidad\nCreemos que el éxito de la intervención radica en el sentido de pertenencia. Al realizar las actividades en lugares emblemáticos de Deusto (el mercado, la ría), se reduce la “resistencia” del paciente a los cambios de hábito. El entorno deja de ser un espacio geográfico para convertirse en un espacio terapéutico."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#sostenibilidad",
+    "href": "posts/ejemplo_1.html#sostenibilidad",
+    "title": "Nueva intervención sanitaria",
+    "section": "Sostenibilidad",
+    "text": "Sostenibilidad\nA diferencia de los programas de gimnasio hospitalario, las rutas por la ría y el uso del mercado local son actividades que los pacientes pueden (y de hecho han continuado) realizar de forma autónoma tras finalizar el estudio. Esto explica por qué los resultados se mantienen a los 12 meses, un fenómeno poco común en intervenciones educativas puramente teóricas."
+  },
+  {
+    "objectID": "posts/ejemplo_1.html#limitaciones",
+    "href": "posts/ejemplo_1.html#limitaciones",
+    "title": "Nueva intervención sanitaria",
+    "section": "Limitaciones",
+    "text": "Limitaciones\nAl ser un estudio abierto, no se puede descartar el efecto Hawthorne (los pacientes mejoran porque saben que están siendo observados). Asimismo, el barrio de Deusto tiene unas infraestructuras peatonales excelentes que podrían facilitar resultados que en otros barrios con mayor pendiente o menos recursos sociales serían más difíciles de alcanzar."
+  },
+  {
+    "objectID": "post.html",
+    "href": "post.html",
+    "title": "Formación en Invest. Cuantitativa para EIR / MIR",
+    "section": "",
+    "text": "Enfermedad en el barrio de Deusto\n\n\n\nECA\n\n\n\nHemos detectado una nueva enfermedad en Deusto, veremos que nos dice la estadística\n\n\n\nIker Apraiz\n\n\n10 abr 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nNueva intervención sanitaria\n\n\n\nECA\n\n\n\nImpacto de la Intervención Educativa Basada en Activos Comunitarios ‘Deusto-Osasun’ en el Control de la Diabetes Mellitus Tipo 2: Un Ensayo Clínico Aleatorizado\n\n\n\nIker Apraiz\n\n\n10 abr 2026\n\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Formación en Invest. Cuantitativa para EIR / MIR",
+    "section": "",
+    "text": "“Nuestra mayor herramienta…”\n\n\n“…para nuestros mayor tesoro”\n\n\n\n\n\n\n\n\nTe encuentras en la página web para la formación en investigación cuantitativa de EIR / MIR 2026.\n\n\n¡Bienvenid@!"
+  },
+  {
+    "objectID": "apuntes.html",
+    "href": "apuntes.html",
+    "title": "Notas generales sobre investigación cuantitativa",
+    "section": "",
+    "text": "La investigación sanitaria representa la herramienta central para mejorar los cuidados y tratamiento sanitarios ofrecidos a la población. Sin duda, el uso del actual método científico a permitido lograr avances sanitarios que han permitido no solo alargar la esperanza de vida sino mejorar la calidad de vida de ésta.\nEn cuanto a la investigación cuantitativa se refiere, esta se centra en el estudio de fenómenos a través de la recolección y análisis de datos numéricos. Este tipo de investigación se basa en la objetividad, la precisión y la generalización de los resultados obtenidos. La investigación cuantitativa se utiliza para responder preguntas de investigación específicas, probar hipótesis y establecer relaciones causales entre variables."
+  },
+  {
+    "objectID": "apuntes.html#fase-0-la-teorización-y-planteamiento-del-experimento",
+    "href": "apuntes.html#fase-0-la-teorización-y-planteamiento-del-experimento",
+    "title": "Notas generales sobre investigación cuantitativa",
+    "section": "Fase 0: La teorización y planteamiento del experimento",
+    "text": "Fase 0: La teorización y planteamiento del experimento\n\nTodos proceso científico comienza con la observación de un fenómeno físico o psicológico y una pregunta de investigación acerca de dicha fenómeno. Tras ello, comienza una teorización e hipótesis argumentada que se complementa con un experimento para confirmar o refutar la hipótesis planteada.\nEn ciencias de la salud, la teorización se torna en uno de los ejes vertables de la investigación. Debido a la naturaleza compleja y cambiante de la disciplina, la realización de teórias y leyes generales como ocurre en otras disciplinas científicas se torna complicado. Por lo general, las ciencias sanitarias centran su argumentación en los procesos inductivos. Sin embargo, este hecho no planteada una incompatibilidad con la teorización.\nSe ha demostrado como la realización de análisis estadísticos masivos “hacer por hacer” puede llegar a formular conclusiones incorrectas. Es por ello que, la teorización es de vital importancia.\nEsta teorización se debe realizar de forma argumentada. A su vez, en el campo de la estadística también se han realizado esfuerzos por desarrollar herramientas de teorización que busquen la “causalidad” (no discutiremos en estos apuntes el concepto de causalidad). Una herramienta gráfica para el desarrollo de una teoría en sanidad es el uso de Diagrama Acíclicos Dirigidos (DAGs) o gráficos de Path.\n\n\nPlanteamiento del experimento\n\nTras la realización de la teorización debemos de realizar el planteamiento del experimento. Los distintos tipos de experimentos que se pueden llegar a plantear en ciencias de la salud en el ámbito concreto de la Salud Pública, Comunitaria o Epidemiología tiene como objetivo general reducir variables confusoras y exclarecer la ruta causal entre las variables estudiadas.\n\n\n\n\n\n\nAdvertenciaVariables confusora\n\n\n\nFactor que rodea al fenomeno que queremos estudiar y que, de un modo u otro, enturbia la relación causal de nuestra teoría incapacitandonos en conocer la relación directa entre las variables estudiadas.\n\n\nEn términos generales podemos clasificar los estudios en función de si estos son intervencionistas (realizar “algo sobre la población”) u observacionales (“miramos la población”).\n\n\n\n\n\n\nTipEstudio experimentales\n\n\n\n\n\nEstos estudios se caracterizan debido a que incorporar la acción directa del investigador. Dentro de ellos, entre los principales, podemos encontrar:\n\nEnsayos clínicos.\nEstudios Pre - post.\nEstudios Cuasiexperimentales\n\n\n\n\n\n\n\n\n\n\nTipEstudio observacionales\n\n\n\n\n\nEstos estudios se caracterizan debido a que el investigador es un mero observador del fenómeno. Dentro de ellos, entre los principales, podemos encontrar:\n\nCohortes.\nCaso - controles.\nEcológicos.\n\n\n\n\n\n\nSelección de la población y la muestra\n\nA su vez, se debe seleccionar los individuos que se encuentran inmersos en el fenómenos estudiado. Por lo general, los individuos a los que les afecta globalmente un fenómeno son la población. Sin embargo, es sanidad, la población puede ser tan extensa que resulta imposible trabajar con ella (la hipertensión es un fenómeno que afecta a toda la población humana). Es por ello que, se debe especificar cuales son las características definitorias de una población estudia y, tras ello, se realiza la extracción de una muestra de la población (un número “manejable de individuos de la población”).\nEn términos de selección de la muestra, existen dos conceptos importantes que deben ser tenidos en cuenta, a saber:\n\n\n\n\n\n\nTipSelección de individuos\n\n\n\n\n\nNos referimos al proceso de selección de los individuos que conformarán la muestra de la población. El proceso de selección puede realizarse a través de la metodología de aleatorización (“azar”) o nó. Debidoa estos encontramos dos sub-procesos:\nMuestreo probabilístico Se hace uso del proceso de aleatorización, logrando una representatividad de la muestra. Dentro de este subproceso podemos destacar:\n\nMuestreo aletaorio simple.\nMuestreo aletaroio estratificado.\nMuestreo por conglomerados.\nMuestreo estratificado.\n\nMuestreo no probabilístico No se hace uso del proceso de aleatorización no logrando la representatividad de la muestra. Dentro de este subproceso podemos destacar:\n\nMuestreo por conveniencia.\nMuestreo por cuotas.\nMuestreo en bola de nieve.\n\n\n\n\n\n\n\n\n\n\nTiptamaño de la muestra\n\n\n\n\n\nNos referimos a la cuantía de individuos que se deben de incorporar a la muestra (cantidad). Para estimar la cantidad de personas necesarias, por lo general, se hace uso de 3 conceptos, a sebr:\n\nError tipo I: La probabilidad de error de rechazar la hipótesis nula cuando es verdadera (habitualmente de 0.05).\nError tipo II: La probabilidad de error de rechazar la hipótesi alternativa cuando es verdadera (habitualmente de 0.2)\nEfecto estimado: Estimación del efecto que queremos medir.\n\n\n\n\nTras la realización de la teorización, la creación del modelo de experimento (tipo de estudio), la selección de la población y la muestra; nos encontramos lista para comenzar el experimento y la recogida de datos."
+  },
+  {
+    "objectID": "apuntes.html#fase-1-la-recogida-de-datos",
+    "href": "apuntes.html#fase-1-la-recogida-de-datos",
+    "title": "Notas generales sobre investigación cuantitativa",
+    "section": "Fase 1: La recogida de datos",
+    "text": "Fase 1: La recogida de datos\n\nLa recogida de datos en investigación cuantitativa representa uno de los momento clave. Si la información recogida no representa la realidad de la situación, resulta imposible obtener una imagen certera de los hechos que han ocurrido y no se puede realizar ningún tipo de inferencia del experimento. Por ello, antes de comenzar con un planteamiento de recogida de datos, se hace necesario conocer los tipos de datos exitentes:\n\n\n\n\n\n\nTipDatos cualitativos\n\n\n\n\n\nLos datos cualitativos son aquellos que recogen información respecto a alguna cualidad del sujeto que se representa por categorias predifinidas. Estas categorias pueden tener un orden (siendo alguna mas “importante” que otra) o no tenerlo. Por ello, tenemos:\n\nVariables cualitativas ordinales: Poseen jerarquia.\nVariables cualitativas nominales: No poseen jearquía.\n\n\n\n\n\n\n\n\n\n\nTipDatos cuantitativas\n\n\n\n\n\nLos datos cuantitativos son aquellos que recogen información de cantidad o magnitud. Por lo general, se presentan a través de números y escalas. En función del tipo de valor que permitamos que tengas las escalas podemos diferencias dos tipos de variables cuantitativas:\n\nVariables cuantitativas discretas: Solo pueden tomar valores enteros.\nVariables cuantitativas continuas: Pueden tomar cualquier valor dentro de un rango determinado.\n\n\n\n\nAmbos datos tiene la misma importancia y deberán ser recogidos en función del tipo hipótesis y/o experimento que nos encontramos plateando.\nPara recabar la información de los datos se realiza un procedimiento de recogida conocido como el proceso de recogida de datos. Para la realización de este proceso se realiza un protocolo en el que se diseñan y se hacen uso de instrumentos que permitan recabar la información necesaria. Por lo general, en ciencias de la salud podemos encontrar los siguientes instrumentos:\n\n\n\n\n\n\nTipDispositivos de medición\n\n\n\n\n\nSe tratan de dispositivos diseñados para extraer alguna información del sujeto. Dentro de este grupo podemos encontrar algunos clásicos como son: Esfingomanómetros, electrocardiográmas, básculas…\n\n\n\n\n\n\n\n\n\nTipCuestionarios\n\n\n\n\n\nSe tratan de formularios con preguntas predifinidas que tratan de realizar una recopila de información. Estos formularios pueden ser realizamos por una persona externa o por el propio sujeto (formularios autoreportados).\n\n\n\nEn cuanto a los instrumentos de medida se debe tener en cuenta que un mal uso de estos puede conllevar a falsear los datos recogidos. Esta situación se conoce como sesgos de medición. Por lo general, los errores más comunes pueden ser intrínsecos de los instrumentos o derivados de su manipulación son:\n\n\n\n\n\n\nAdvertenciaErrores intrínsecos\n\n\n\n\nDispositivos de medición mal calibrados.\nCuestionarios no validados.\n\n\n\n\n\n\n\n\n\nAdvertenciaErrores intrínsecos\n\n\n\n\nFalta de entrenamiento en el uso de los dispositivos.\nMala interpretación de los cuestionarios.\n\n\n\n\n\nLa seguridad de los datos\n\nEn la actualidad, los datos utilizados en el mundo sanitario son considerados altamente sensibles y deben ser protegidos. Por ello, todos los estudios de investigación que conlleven el uso de personas identificables deben pasar por un comité de ética oficial.\nA su vez, los datos recogidos deben ser protegidos a través de distintas medidas. Entre ellas podemos encontrar:\n\nEncriptación de los datos.\nEnmascaramiento de los datos.\nProcesos de anonimización.\nCreación de datos sintéticos."
+  },
+  {
+    "objectID": "apuntes.html#fase-2-el-análisis-de-datos",
+    "href": "apuntes.html#fase-2-el-análisis-de-datos",
+    "title": "Notas generales sobre investigación cuantitativa",
+    "section": "Fase 2: El análisis de datos",
+    "text": "Fase 2: El análisis de datos\n\nEn cuanto al análisis de los datos se refiere, en sanidad los argumentos suelen ser de carácter inductivo. Por ello, el uso de la estadística para su análisis tiene especial relevancia.\nLos análisis estadísticos pueden ser clasificados en función de su objetivo general, a saber:\n\n\n\n\n\n\nTipDescriptiva\n\n\n\n\n\nCuando nuestro objetivo es resumir la información y tener una idea general de la información recogida en los datos. Para ello podemos hacer uso de la estadística descriptiva.\n\n\n\n\n\n\n\n\n\nTipBúsqueda de relaciones\n\n\n\n\n\nCuando nuestro objetivo es localizar patrones en las variables que puedan ser usados para generar evidencia y poder predecir situaciones. Para ello podemos hacer uso de la estadística inferencial.\n\n\n\n\n\nEstadística descriptiva\n\nLa estadística descriptiva comprende una serie de procedimientos encaminados a realizar un resumen de la información recogida. Este resumen pueden realizarse unicamente sobre una variable (análisis univariante) o sobre várias variables (análisis multivariante). A su vez, teniendo en cuenta la naturaleza de la variable estudiada, se pueden hacer uso de métodos para variables cualitativas y métodos para variables cuantiativas. Finalmente, los métodos de resumen pueden ser numéricos o gráficos. Con todo ello podemos realizar las siguiente agrupaciones:\n\n\n\n\n\n\nTipVariables cualitativas\n\n\n\n\n\nPor lo general, las variables cualitativas se resumen numericamente a través de porcentajes; otros métodos menos comunes pueden ser el índice Shannon o el índice Simpson. Graficamente a través de gráficos de tarta o de barras.\nEn el análisis multivariante se suelen hacer uso de tablas de contingencia.\n\n\n\n\n\n\n\n\n\nTipVariables cuantitativas\n\n\n\n\n\nPor lo general, las variables cuantitativas se resumen haciendo uso de medidas de tendencia central (media o mediana) y de dispersión (desviación estándar o rango intercuartílico). También encontramos otros métodos como es el coeficiente de variación. En cuanto al análisis gráfico, podemos encontrar el uso de los histogramas o diagramas de caja.\nA su vez, valorar la naturaleza de la distribución de los datos suele ser recomendable. Por lo general, en ciencias de la salud, los datos suelen poseer una distribución normal que puede ser comprobada con las pruebas de shapiro-wilk o kolmogorov-smirnov. En caso de que los datos no posean una distribución normal, se recomienda el uso de medidas de tendencia central y dispersión no paramétricas (mediana y rango intercuartílico).\n\n\n\n\n\n\nEstadística inferencial\n\nLa estadística inferencial comprende procedimentos para la búsqueda de relaciones entre 2 variables (análisis bivariante) o entre más de dos variables (análisis multivariante). La búsqueda de relaciones suele conformarse a través de la búsqueda de patrones. Dentro de la estadística inferencial podemos encontrar, a su vez, dos vertientes: La estadística inferencial frecuentista (más clásica, centrada unicamente sobre los datos recogidos e historicamente más utilizada en sanidad) y la estadística inferencial bayesina (más novedosa, centrada tanto en los datos recogidos como en el conocimiento previo).\n\n\n\n\n\n\nNotaErrores intrínsecos\n\n\n\nPor su uso generalizado, nos centraremos mayormente en la estadística inferencial frecuentista.\n\n\nPara valorar la existencia o no de relación se ha estandarizado (en la estadística inferencial frecuentista) el uso del valor de p; donde un valor bajo viene interpretado como una relación estadísticamente significativa. El umbral del valor de p debe ser fijado con antelación a la recogida de datos siendo, en sanidad, habitualmente de p &lt; 0.05. Podemos encontrar otras medidas de asociación como los intervalos de confianza.\nEn cuanto a las pruebas matemáticas para obtener estos valores de p, por lo general, dependeran del tipo de análisis (bivariante o multivariante) y la naturaleza de los datos. A continuación, se enlistan las pruebas más comunes:\n\n\n\n\n\n\nTipBivariante. Cualitativa - Cualitativa\n\n\n\n\n\n\nPrueba Chi-cuadrado (con o sin correción de yates).\nF de Fisher.\nMcNemar.\n\n\n\n\n\n\n\n\n\n\nTipBivariante. Cuantitativa - Cuantitativa\n\n\n\n\n\n\np de pearson.\ns de spearman.\n\n\n\n\n\n\n\n\n\n\nTipBivariante. Cualitativa - Cuantitativa\n\n\n\n\n\n\nt de student\nU de Mann - Whitney\nANOVA\nKruskal - Wallis\n\n\n\n\n\n\n\n\n\n\nTipMultivariante. Cualitativa\n\n\n\n\n\n\nAnálisis de correspondencia\n\n\n\n\n\n\n\n\n\n\nTipMultivariante. Cuantitativa - Cuantitativa / Cualitativa\n\n\n\n\n\n\nAnálisis de regresión\n\n\n\n\n\n\n\n\n\n\nTipMultivariante. Cualitativa - Cuantitativa / Cualitativa\n\n\n\n\n\n\nAnálisis de clasificación\n\n\n\n\nTras valorar la existencia de asociación entre las variables combiene analizar cuan fuerte es dicha asociación. Para ello se puede hacer uso de pruebas que cuantifiquen el “tamaño del efecto”. Para esta metodología también se hará uso de pruebas en función de la naturaleza de las variables. Algunas de las más conocidas pueden ser:\n\nd de Cohen.\nh de Cohen.\nOdd ratio.\nRiesgo relativo.\nCoeficientes \\(\\beta\\) de los modelos de regresión / clasificación.\n\n\n\nEstadística inferencial bayesina\n\nLa estadística inferencial bayesina se basa en el teorema de Bayes, que establece una relación entre la probabilidad de un evento dado un conjunto de datos y la probabilidad de los datos dado el evento. En este enfoque, se asigna una probabilidad a cada hipótesis posible antes de observar los datos (conocida como la “probabilidad a priori”) y luego se actualiza esta probabilidad a medida que se recopilan los datos (conocida como la “probabilidad a posteriori”).\nLa estadística bayesiana permite incorporar el conocimiento previo en el análisis de datos y proporciona una interpretación más intuitiva de los resultados, ya que se centra en la probabilidad de las hipótesis en lugar de en la significancia estadística.\nMencionaremos unicamente el factor de bayes (FB10), que se trata de una medida de la evidencia a favor de una hipótesis en comparación con otra. Un FB10 mayor que 1 indica evidencia a favor de la hipótesis alternativa, mientras que un FB10 menor que 1 indica evidencia a favor de la hipótesis nula. Un FB10 igual a 1 indica que los datos no proporcionan evidencia a favor de ninguna de las dos hipótesis. A su vez, encontramos el intervalo de credibilidad que se trata de un rango de valores dentro del cual se espera que se encuentre el valor verdadero de un parámetro con una cierta probabilidad. Por ejemplo, un intervalo de credibilidad del 95% indica que hay un 95% de probabilidad de que el valor verdadero del parámetro se encuentre dentro de ese rango.\n\n\n\n\nModelos predictivos\n\nFinalmente, uno de los grandes objetivos en ciencias de la salud es la creación de modelos matemáticos que permitan predecir, haciendo uso de información previa y actual, acontecimientos futuros.\nEn función del tipo de evento que queramos predecir (cualitativo o cuantitativo) disponemos de dos tipos de modelaje, a saber:\n\n\n\n\n\n\nTipModelos de clasificación\n\n\n\n\n\nSe utilizan cuando la variable respuesta (\\(Y\\)) es cualitativa (nominal u ordinal). Los algoritmos más destacados son:\n\nRegresión logística: El estándar para clasificación binaria.\nMáquinas de Soporte Vectorial (SVM): Muy potentes para fronteras complejas.\nÁrboles de clasificación: Muy intuitivos y visuales (ej. CART, CHAID).\nRandom Forest: Un conjunto de árboles que mejora la precisión.\nK-Nearest Neighbors (KNN): Clasifica según la “cercanía” a otros datos ya etiquetados.\nAnálisis Discriminante: Útil cuando se cumplen supuestos de normalidad.\n\n\n\n\n\n\n\n\n\n\nTipModelos de regresión\n\n\n\n\n\nSe utilizan cuando la variable respuesta (\\(Y\\)) es cuantitativa (continua o discreta). Podemos encontrar:\n\nRegresión lineal (Simple y Múltiple): Relación lineal entre variables.\nModelos Aditivos Generalizados (GAM): Permiten relaciones no lineales más flexibles.\nÁrboles de regresión: Similares a los de clasificación, pero predicen un valor numérico.\nRedes Neuronales: Para regresiones de alta complejidad."
+  },
+  {
+    "objectID": "apuntes.html#fase-3-la-comunicación-de-resultados",
+    "href": "apuntes.html#fase-3-la-comunicación-de-resultados",
+    "title": "Notas generales sobre investigación cuantitativa",
+    "section": "Fase 3: La comunicación de resultados",
+    "text": "Fase 3: La comunicación de resultados\n\nLos resultados de los estudios deben ser comunicados. Para ello, se comentarán brevemente algunas pautas a la hora de realizar dicha comunicaciones. En términos generales, la comunicación de los resultados obtenidos en los estudios realizados se ejecuta a través de la publicación en revistas científicas de distinta índole y en congresos.\n\n\n\n\n\n\nTipRevistas científicas\n\n\n\n\n\nEl impacto de las revistas científicas se cuantifica a través de distintos índices y se clasifican por quartiles y deciles. Esta clasificación se realiza anualmente. Así, revistas con Q1 o Decil10 serán revistas de alto impacto, mientras que revistas Q4 tendrán un menor impacto. También se debe comentar que existen revistas que no se encuentran dentro de éstos índices (revistas no indexadas). Teniendo estas poco impacto.\nEn cuanto al formato de publicación, este puede ser en formato abierto (open science) o bajo pago del artículo.\n\n\n\n\n\n\nAdvertenciaErrores intrínsecos\n\n\n\nEn la actualidad, se están realizando grandes esfuerzos por fomentar el formato de open science\n\n\n\n\n\n\n\n\n\n\n\nTipComunicaciones en congreso\n\n\n\n\n\nLas comunicaciones en congresos y eventos científicos se suele realizar de forma mas resumida. Estas comunicaciones habitualmente se realizan a través de poster o comunicación oral.\n\n\n\nFinalmente, se debe destacar los grandes esfuerzos que se están realizando por la difusión del conocimiento abierto y colaborativo. Por ello, existen ciertas plataformas donde se puede realizar la difusón del conocimiento de forma abierta. Un ejemplo es la plataforma Zenodo."
+  },
+  {
+    "objectID": "apuntes.html#fase-4-la-implementación-de-los-resultados",
+    "href": "apuntes.html#fase-4-la-implementación-de-los-resultados",
+    "title": "Notas generales sobre investigación cuantitativa",
+    "section": "Fase 4: La implementación de los resultados",
+    "text": "Fase 4: La implementación de los resultados\n\nUna vez finalizada el proceso de “generación de la evidencia” nos podemos encontrar en la fase de implementar dicha evidenica a nuestra práctica diária. Mencionaremos ciertas pinceladas acerca de los procesos utilizados para la implementación de nuevas prácticas sanitarias:\nLa ciencia de la implementación, trata de garantizar una correcta implantación de una nueva práctica clínica, logrando que ésta se mantenga de forma permanente en el tiempo. Para ello, se hace uso de distintas metodologías que tratan de identificar los agentes involucrados, la barreras y facilitadores y las distintas intervenciones que pueden garantizar una implantación exitosa de la intervención.\nMencionaremos aquí dos tipo de metodologías: Implementation mapping y Behaviour Change Wheel"
+  },
+  {
+    "objectID": "apuntes.html#fase-5-evaluación-económica",
+    "href": "apuntes.html#fase-5-evaluación-económica",
+    "title": "Notas generales sobre investigación cuantitativa",
+    "section": "Fase 5: Evaluación económica",
+    "text": "Fase 5: Evaluación económica\n\nLa evaluación económica de las intervenciones se trata de otras de las vertientes de gran importancia en la generación de conocimiento. Debido a la limitación de recursos disponibles y la alta demanda sobre el sistema sanitario, las intervencioens deben ser economicamente solventes.\nMencionameremos brevemente dos tipo de aproximaciones que se pueden realizar para valorar la rentabilidad de las intervenciones: Estudios de coste-efectividad y Estudio de coste-utilidad"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "enlaces.html",
+    "href": "enlaces.html",
+    "title": "Programas estadísticos de análisis de datos",
+    "section": "",
+    "text": "Jamovi: https://www.jamovi.org/\nJasp: https://jasp-stats.org/\nBlueSky: https://www.blueskystatistics.com/\n\n\n\n\n\nR: https://www.r-project.org/\nPython: https://www.python.org/\n\n\n\n\n\nRStudio: https://posit.co/download/rstudio-desktop/\nVisual Studio Code: https://code.visualstudio.com/\nAnaconda: https://www.anaconda.com/products/distribution"
+  },
+  {
+    "objectID": "enlaces.html#programas-con-interfaz",
+    "href": "enlaces.html#programas-con-interfaz",
+    "title": "Programas estadísticos de análisis de datos",
+    "section": "",
+    "text": "Jamovi: https://www.jamovi.org/\nJasp: https://jasp-stats.org/\nBlueSky: https://www.blueskystatistics.com/"
+  },
+  {
+    "objectID": "enlaces.html#programas-de-línea-de-comandos",
+    "href": "enlaces.html#programas-de-línea-de-comandos",
+    "title": "Programas estadísticos de análisis de datos",
+    "section": "",
+    "text": "R: https://www.r-project.org/\nPython: https://www.python.org/"
+  },
+  {
+    "objectID": "enlaces.html#interfaces-gráficas",
+    "href": "enlaces.html#interfaces-gráficas",
+    "title": "Programas estadísticos de análisis de datos",
+    "section": "",
+    "text": "RStudio: https://posit.co/download/rstudio-desktop/\nVisual Studio Code: https://code.visualstudio.com/\nAnaconda: https://www.anaconda.com/products/distribution"
+  },
+  {
+    "objectID": "posts/ejempllo_2.html",
+    "href": "posts/ejempllo_2.html",
+    "title": "Enfermedad en el barrio de Deusto",
+    "section": "",
+    "text": "Introducción\nRecientemente en el barrio de Deusto hemos detectado un pico en los casos de Covid-19. Necesitamos conocer cual es la distribución de esta situación. Contamos con el siguiente gráfico:\n\n\n\nDistribución de Covid-19 en Deusto\n\n\nEncontramos las siguientes estadísticas\n\n\n\nI de moran\nvalor p\n\n\n\n\n0.0481\n0.2014\n\n\n\nDescriptivas de densidad (casos / Km cuadrados)\n\n\n\nDensidad media (DS, CV)\nDensidad mediana (RIQ, CVRIQ)\n\n\n\n\n2143.4 (1973.30; 0.92)\n1545.5 (2578; 1.66)"
+  }
+]
